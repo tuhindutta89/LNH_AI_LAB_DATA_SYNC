@@ -1,0 +1,21 @@
+{
+  "mssql_schema": "dbo",
+  "postgres_schema": "dbo",
+  "chunk_size": 50000,
+  "table_mappings": {
+    "d_SAP_Batch_Characteristics": "d_sap_batch_characteristics",
+    "d_SAP_LifeSciences_Batch_Material": "d_sap_lifesciences_batch_material",
+    "d_SAP_LifeSciences_Order_Contact": "d_sap_lifesciences_order_contact",
+    "f_File_Genotyping": "f_file_genotyping",
+    "f_File_HLA": "f_file_hla",
+    "f_LifeNet_Open_Sales_Orders_Life_Sciences": "f_lifenet_open_sales_orders_life_sciences",
+    "f_SAP_Inventory_Finished_Goods": "f_sap_inventory_finished_goods",
+    "fact_sales_consignment_contract": "fact_sales_consignment_contract",
+    "dim_customer_biologics": "dim_customer_biologics",
+	  "dim_ops_batch_characteristics": "dim_ops_batch_characteristics"
+  },
+  "clean_null_string_tables": [
+    "f_LifeNet_Open_Sales_Orders_Life_Sciences",
+    "f_SAP_Inventory_Finished_Goods"
+  ]
+}
